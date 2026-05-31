@@ -1,0 +1,18 @@
+[
+  {
+    "csv_row": 725,
+    "pdf": "003_Breakouts_Qullamaggie_Style_Dataset_Part_III.pdf",
+    "chart_page": 230,
+    "current_ticker": "CHAR",
+    "ocr_texts": [
+      "Chart: 0l,30",
+      "01",
+      "=",
+      "30",
+      "GET",
+      "X",
+      "#01, 0-1 GLASS INC, 30,",
+      "00.00-00:00 (Dynamic)"
+    ]
+  }
+]

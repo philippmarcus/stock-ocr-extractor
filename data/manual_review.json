@@ -1,0 +1,101 @@
+[
+  {
+    "csv_row": 65,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 201,
+    "ticker": "MTCH",
+    "date": "",
+    "review_ticker_img": "001_p0201_ticker.png",
+    "review_date_img": "001_p0201_date.png"
+  },
+  {
+    "csv_row": 75,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 231,
+    "ticker": "RFP",
+    "date": "",
+    "review_ticker_img": "001_p0231_ticker.png",
+    "review_date_img": "001_p0231_date.png"
+  },
+  {
+    "csv_row": 90,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 276,
+    "ticker": "ASRT",
+    "date": "",
+    "review_ticker_img": "001_p0276_ticker.png",
+    "review_date_img": "001_p0276_date.png"
+  },
+  {
+    "csv_row": 94,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 288,
+    "ticker": "CRC",
+    "date": "",
+    "review_ticker_img": "001_p0288_ticker.png",
+    "review_date_img": "001_p0288_date.png"
+  },
+  {
+    "csv_row": 99,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 303,
+    "ticker": "RFP",
+    "date": "",
+    "review_ticker_img": "001_p0303_ticker.png",
+    "review_date_img": "001_p0303_date.png"
+  },
+  {
+    "csv_row": 111,
+    "pdf": "001_Breakouts_Qullamaggie_Style_Dataset_Part_I.pdf",
+    "chart_page": 339,
+    "ticker": "CRC",
+    "date": "",
+    "review_ticker_img": "001_p0339_ticker.png",
+    "review_date_img": "001_p0339_date.png"
+  },
+  {
+    "csv_row": 352,
+    "pdf": "002_Breakouts_Qullamaggie_Style_Dataset_Part_II.pdf",
+    "chart_page": 53,
+    "ticker": "",
+    "date": "2020-02-10",
+    "review_ticker_img": "002_p0053_ticker.png",
+    "review_date_img": "002_p0053_date.png"
+  },
+  {
+    "csv_row": 380,
+    "pdf": "002_Breakouts_Qullamaggie_Style_Dataset_Part_II.pdf",
+    "chart_page": 137,
+    "ticker": "",
+    "date": "2020-06-15",
+    "review_ticker_img": "002_p0137_ticker.png",
+    "review_date_img": "002_p0137_date.png"
+  },
+  {
+    "csv_row": 576,
+    "pdf": "002_Breakouts_Qullamaggie_Style_Dataset_Part_II.pdf",
+    "chart_page": 725,
+    "ticker": "",
+    "date": "",
+    "review_ticker_img": "002_p0725_ticker.png",
+    "review_date_img": "002_p0725_date.png"
+  },
+  {
+    "csv_row": 769,
+    "pdf": "003_Breakouts_Qullamaggie_Style_Dataset_Part_III.pdf",
+    "chart_page": 362,
+    "ticker": "",
+    "date": "",
+    "review_ticker_img": "003_p0362_ticker.png",
+    "review_date_img": "003_p0362_date.png"
+  },
+  {
+    "csv_row": 833,
+    "pdf": "003_Breakouts_Qullamaggie_Style_Dataset_Part_III.pdf",
+    "chart_page": 554,
+    "ticker": "",
+    "date": "",
+    "review_ticker_img": "003_p0554_ticker.png",
+    "review_date_img": "003_p0554_date.png"
+  }
+]

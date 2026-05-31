@@ -1,0 +1,20 @@
+# Python environment
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Large PDF source files (too big for git)
+data/*.pdf
+
+# Debug/temp images
+data/*.png
+data/debug_*.png
+data/struct_*.png
+data/ep_*.png
+data/page*.png
+data/pdf*.png
+
+# Logs
+data/extraction_log.txt
+data/extraction_err.txt

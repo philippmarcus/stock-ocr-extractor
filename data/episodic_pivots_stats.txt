@@ -1,0 +1,172 @@
+======================================================================
+  EPISODIC PIVOT CALIBRATION STATISTICS
+======================================================================
+
+  Total extracted entries : 969
+  Accepted (≥3+signal)    : 532  (54.9%)
+  Marginal (no signal/few): 206  (21.3%)
+  Rejected (unreachable)  : 231  (23.8%)
+  Date corrected (DD↔MM)  : 99
+  Note: 'accepted' = ≥3 total votes AND ≥1 EP signal vote (catalyst or volume)
+
+── Council vote breakdown ──────────────────────────────────────────
+  Calibration reason                             Count
+  ---------------------------------------------------
+  ok                                               433
+  no_signal                                        206
+  ok:date_ddmm_corrected                            99
+  invalid_date_format                               50
+  date_before_data_start                            23
+  no_parquet:MOVI                                   17
+  no_parquet:MDI                                    12
+  no_parquet:HOLI                                    4
+  no_parquet:SKX                                     3
+  no_parquet:SPLK                                    3
+  no_parquet:NVRO                                    3
+  no_parquet:OMI                                     3
+  no_parquet:SWIR                                    2
+  no_parquet:ATVI                                    2
+  no_parquet:IRBT                                    2
+  no_parquet:CTLT                                    2
+  no_parquet:SPR                                     2
+  no_parquet:CUTR                                    2
+  no_parquet:EBR                                     2
+  no_parquet:SIVB                                    2
+  no_parquet:GPS                                     2
+  no_parquet:HIBB                                    2
+  no_parquet:INFN                                    2
+  no_parquet:PGTI                                    2
+  no_parquet:GES                                     2
+  no_parquet:HSII                                    2
+  no_parquet:NEWR                                    2
+  no_parquet:HEAR                                    2
+  no_parquet:CONN                                    2
+  no_parquet:MODG                                    2
+  no_parquet:GCI                                     2
+  no_parquet:HBI                                     2
+  no_parquet:NUVA                                    2
+  no_parquet:REVG                                    2
+  no_parquet:HO                                      2
+  no_parquet:PRO                                     2
+  no_parquet:RUTH                                    2
+  no_parquet:HZNP                                    2
+  no_parquet:YELL                                    2
+  no_parquet:BGFV                                    2
+  no_parquet:MAXR                                    2
+  no_parquet:ODP                                     2
+  no_parquet:PGRE                                    2
+  no_parquet:JWN                                     2
+  no_parquet:GOEV                                    2
+  no_parquet:SQ                                      1
+  no_parquet:GCP                                     1
+  no_parquet:MOVIN                                   1
+  no_parquet:LTE                                     1
+  no_parquet:LHCG                                    1
+  no_parquet:AJRD                                    1
+  no_parquet:KIRK                                    1
+  no_parquet:SGH                                     1
+  no_parquet:TTF                                     1
+  no_parquet:TGH                                     1
+  no_parquet:IGT                                     1
+  no_parquet:RCM                                     1
+  no_parquet:WWE                                     1
+  no_parquet:RFP                                     1
+  no_parquet:SEAS                                    1
+  no_parquet:PETQ                                    1
+  no_parquet:HEIA                                    1
+  no_parquet:SCS                                     1
+  no_parquet:SAVE                                    1
+  no_parquet:WWS                                     1
+  no_parquet:HSC                                     1
+  no_parquet:GOL                                     1
+  no_parquet:MRC                                     1
+  no_parquet:LANC                                    1
+  no_parquet:BIG                                     1
+  no_parquet:RAD                                     1
+  no_parquet:RDFN                                    1
+  no_parquet:TUP                                     1
+  no_parquet:USX                                     1
+  no_parquet:NXGN                                    1
+  date_not_reachable                                 1
+  no_parquet:PNM                                     1
+  no_parquet:DESP                                    1
+  no_parquet:HT                                      1
+  no_parquet:INT                                     1
+  no_parquet:TPX                                     1
+  no_parquet:SJR                                     1
+  no_parquet:AAN                                     1
+  no_parquet:SWCH                                    1
+  no_parquet:CIO                                     1
+  no_parquet:LGFA                                    1
+  no_parquet:LAZR                                    1
+  no_parquet:KAR                                     1
+  no_parquet:TRQ                                     1
+  no_parquet:NOVA                                    1
+  no_parquet:TPIC                                    1
+  no_parquet:RCII                                    1
+
+── Forward return stats (event-inclusive, from prev close) ─────────
+  Statistic                        fwd-3d     fwd-5d    fwd-10d
+  ------------------------------------------------------------
+  n (valid)                           738        738        738
+  Mean                              0.45%      0.82%      1.40%
+  Median                            0.32%      0.46%      0.73%
+  Std                               6.77%      8.63%     10.83%
+  Min                             -26.44%    -31.13%    -56.50%
+  Max                              49.45%     98.89%     57.07%
+
+── Forward return stats (post-event, from t0 close) ────────────────
+  Statistic                       post-3d    post-5d   post-10d
+  ------------------------------------------------------------
+  n (valid)                           738        738        738
+  Mean                              0.43%      0.80%      1.40%
+  Median                            0.07%      0.34%      0.94%
+  Std                               5.62%      7.68%     10.33%
+
+── Verdict distribution ────────────────────────────────────────────
+  Verdict                          fwd-3d   fwd-5d  fwd-10d
+  ----------------------------------------------------------
+  STRONG                              121      172      220
+  positive                            122      122       95
+  flat                                147       98       83
+  negative                            348      346      340
+
+  >= 5.0% STRONG (fwd-5d):   172 / 738 = 23.3%
+  >= 2.0% positive (fwd-5d): 294 / 738 = 39.8%
+
+── Top 20 (fwd-5d) ─────────────────────────────────────────────────
+     Datum Ticker    t0_date  close_ref  close_t5  rocp5  rocp_post5 verdict5  votes  signal_votes calibration_status
+2021-07-21   GREE 2021-07-21   217.8744  433.3333  98.89       81.21   STRONG      5           2.0           accepted
+2019-11-01   EVER 2019-11-01    20.3000   30.5800  50.64       40.60   STRONG      5           2.0           accepted
+2020-02-11   ENPH 2020-02-11    38.6100   57.2200  48.20       44.28   STRONG      4           2.0           accepted
+2018-06-04   FIVE 2018-06-04    71.3900  101.2400  41.81       31.07   STRONG      4           2.0           accepted
+2020-11-19   MSTR 2020-11-19    21.2960   27.1260  27.38       24.94   STRONG      5           2.0           accepted
+2019-05-09   TTGT 2019-05-09    17.4700   21.4900  23.01        0.09   STRONG      4           2.0           accepted
+2018-06-04    ANF 2018-06-04    19.9425   24.4226  22.46       10.95   STRONG      4           2.0           accepted
+2021-05-28    EGY 2021-05-28     2.1730    2.6323  21.13       16.30   STRONG      5           2.0           accepted
+2018-06-04     RH 2018-06-04    98.2700  118.7300  20.82       17.50   STRONG      4           2.0           accepted
+2020-08-12   APPS 2020-08-12    22.9800   27.7400  20.71       14.87   STRONG      4           2.0           accepted
+2018-05-08   TWLO 2018-05-08    44.0900   53.1300  20.50       19.80   STRONG      5           2.0           accepted
+2018-08-02   ZUMZ 2018-08-02    22.5000   27.1000  20.44       16.06   STRONG      4           2.0           accepted
+2021-06-16   PERI 2021-06-16    16.3400   19.4700  19.16       17.64   STRONG      5           2.0           accepted
+2022-03-29   GDYN 2022-03-29    11.8300   14.0700  18.93       -1.33   STRONG      5           2.0           accepted
+2020-11-20   RVLV 2020-11-20    19.9200   23.6000  18.47       21.40   STRONG      4           1.0           accepted
+2018-08-22   PLAB 2018-08-22     8.9500   10.6000  18.44        4.95   STRONG      5           2.0           accepted
+2020-01-08    SNX 2020-01-08    59.4841   70.1190  17.88       18.26   STRONG      5           2.0           accepted
+2020-06-19   SPOT 2020-06-19   225.2800  264.9500  17.61       14.55   STRONG      5           2.0           accepted
+2020-12-15   LQDT 2020-12-15    16.2000   19.0000  17.28       19.12   STRONG      5           2.0           accepted
+2021-02-25     SM 2021-02-25    13.4695   15.7944  17.26       23.88   STRONG      5           2.0           accepted
+
+── Worst 10 (fwd-5d) ───────────────────────────────────────────────
+     Datum Ticker    t0_date  close_ref  close_t5  rocp5  rocp_post5 verdict5  votes  signal_votes calibration_status
+2022-07-07   BORR 2022-07-07     3.3455    2.3041 -31.13      -33.16 negative      5           2.0           accepted
+2022-01-07   SKIN 2022-01-07    21.7900   15.2400 -30.06      -31.23 negative      4           1.0           accepted
+2020-03-10    HEI 2020-03-10    96.0122   67.2194 -29.99      -31.86 negative      5           2.0           accepted
+2022-02-16    RNG 2022-02-16   173.1200  130.3200 -24.72      -20.99 negative      5           2.0           accepted
+2020-03-11    BBY 2020-03-11    55.1566   42.8674 -22.28      -16.63 negative      4           2.0           accepted
+2022-09-19   STEM 2022-09-19   328.8000  256.6000 -21.96      -23.36 negative      4           1.0           accepted
+2022-11-16   GLBE 2022-11-16    25.9800   20.5900 -20.75      -16.10 negative      5           2.0           accepted
+2019-07-11   OMCL 2019-07-11    86.5200   69.5900 -19.57       -7.35 negative      5           2.0           accepted
+2022-04-14   BILL 2022-04-14   209.5700  172.5300 -17.67      -11.98 negative      4           1.0           accepted
+2022-09-22   PLUG 2022-09-22    25.5200   21.0400 -17.55      -12.11 negative      4           1.0           accepted
+======================================================================
