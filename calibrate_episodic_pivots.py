@@ -74,7 +74,7 @@ def calc_rocp(df: pd.DataFrame, t0_pos: int, offset: int, close_ref: float) -> t
         return None, None, None, "insufficient_future_data"
     closeN  = df["Close"].iloc[tN_pos]
     tN_date = df.index[tN_pos]
-    if (tN_date - df.index[t0_pos]).days > offset * 3:
+    if (tN_date - df.index[t0_pos]).days > offset * 2 + 4:
         return closeN, tN_date, None, "data_gap"
     if close_ref == 0:
         return closeN, tN_date, None, "zero_price"
@@ -143,7 +143,13 @@ def _ep_signal_at(df: pd.DataFrame, t0: pd.Timestamp, window: int = SEARCH_WINDO
     for offset in range(min(window + 1, len(df) - t0_pos)):
         idx  = t0_pos + offset
         row  = df.iloc[idx]
-        prev = df["Close"].iloc[idx - 1] if idx > 0 else row["Open"]
+        # Use Open as reference when there's a large data gap (halt/missing data)
+        # to avoid a stale close inflating the computed daily move.
+        if idx > 0:
+            gap_days = (df.index[idx] - df.index[idx - 1]).days
+            prev = df["Close"].iloc[idx - 1] if gap_days <= 10 else row["Open"]
+        else:
+            prev = row["Open"]
         if prev == 0:
             continue
         # Use max of open-gap and close-return to handle gap-and-fade
@@ -217,7 +223,9 @@ def vote_ddmm_sanity(df: pd.DataFrame, datum: pd.Timestamp) -> tuple[int, str, p
     orig_votes = _ep_votes(t0_orig)
     swap_votes = _ep_votes(t0_swap)
 
-    if swap_votes > orig_votes:
+    # Only swap when evidence is decisive: swapped date passes BOTH signals
+    # and the original passes NEITHER (not just "one more vote").
+    if swap_votes == 2 and orig_votes == 0:
         return 0, f"ddmm_swap_better:orig={orig_votes}vs_swap={swap_votes}", swapped
     return 1, f"ddmm_orig_ok:orig={orig_votes}vs_swap={swap_votes}", datum
 
